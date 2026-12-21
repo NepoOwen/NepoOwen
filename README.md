@@ -47,3 +47,4 @@ Most of my time goes into **Pyrodisc**, which I build and run.
 ## <img src="assets/headings/contact.svg" alt="~/contact" height="40">
 
 Open to ideas and to working together. The fastest way to reach me is Discord: `@nepo._.`
+You can also reach me by mail: `admin@pyrodisc.one`
